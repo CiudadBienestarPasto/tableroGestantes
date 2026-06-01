@@ -11,6 +11,7 @@ const COL = {
   riesgoEmocional: "riesgoEmocional", riesgoPP: "riesgosPreconcepcionalesPatologicos",
   consultaCtrl: "consultaPreconcepcionalControl", fechaPrimerCtrl: "fechaPrimerControl",
   micronutrientes: "micronutrientes", discapacidad: "dispcapacidad",
+  //prueba
 };
 
 // ── Utilidades ───────────────────────────────────────────────────────────────
